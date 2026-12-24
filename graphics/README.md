@@ -1,0 +1,7 @@
+# Tower fallback pictures
+
+Taken from the live homepage tower with `node tools/tower/posters.mjs <tmpdir>`. The tower is an original illustrative building modelled in Blender (`tools/tower/tower.py`); it is not a client project. The room films (`/tower/room-*.mp4`) show an illustrative office on one floor, modelled and animated in Blender (`tools/tower/room.py`, then `tools/tower/encode_room.py`). Dusk reflections: "Modern Buildings" HDRI by Poly Haven, CC0.
+
+# Page films
+
+`/films/*.mp4` open the Mentra, solution and industry pages. Each shows an illustrative place, not a client project, modelled and animated in Blender with the shared parts in `tools/tower/kit.py`: `mentra.py` (uses the supplied Mentra mark unchanged), `guest.py`, `plant.py` (bms, facility), `lighting.py`, `air.py`, `sites.py` (cloud, cloudnew, cloudmove), `workplace.py`, `school.py` (education), `shop.py` (retail), `ward.py` (healthcare) and `farm.py` (agriculture). Scripts with more than one story read its name from `STORY`. The short clips (listed in `site/src/content-data/clips.ts`) replace the drawings inside the industry pages: `office.py` and `sites.py` (office-green), in the same office as the film (`office_set.py`), `hospital.py` (`ward_set.py`), `retail.py`, `campus.py` and `field.py` (farm), with shared parts in `props.py`. The Solutions and Industries overview pages show the still pictures of the page films. Encode with `tools/tower/encode.py`; step timings live in `site/src/content-data/films.ts` and captions in `motion.en.ts` / `motion.ar.ts`.
